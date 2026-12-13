@@ -6,7 +6,7 @@
 
 A one-sentence product review of being human, with the star rating built into the joke as deduction arithmetic: five stars to start, two lost at the dentist.
 
-> Being human started at five stars, but I lost two lying to the dentist about flossing while my gums gave me away: ★★★☆☆
+> Being human: five stars, minus two for lying to the dentist about flossing while my gums snitched instantly: ★★★☆☆
 
 ## Run it
 

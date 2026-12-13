@@ -10,8 +10,8 @@ closing rating is three stars rather than a label stuck on the end.
 import os
 
 LINE = (
-    "Being human started at five stars, but I lost two lying to the "
-    "dentist about flossing while my gums gave me away: \u2605\u2605\u2605\u2606\u2606"
+    "Being human: five stars, minus two for lying to the dentist "
+    "about flossing while my gums snitched instantly: \u2605\u2605\u2605\u2606\u2606"
 )
 
 
